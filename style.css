@@ -84,10 +84,7 @@ section {
     justify-content: center;
     align-items: center;
 }
-.home-content {
-    position: relative;
-    right: 20%;
-}
+
 .home-content h3 {
     font-size: 3.2rem;
     font-weight: 700;
@@ -110,6 +107,8 @@ span {
 .home-img img {
     width: 35vw;
     animation: floatImage 4s ease-in-out infinite;
+    border-radius: 50%;
+    border: solid 30px skyblue;
 }
 
 @keyframes floatImage {
@@ -126,7 +125,7 @@ span {
 
 .home-content p {
     font-size: 1.6rem;
-    width: 750px;
+    width: 650px;
     text-align: justify;
 }
 
@@ -181,9 +180,9 @@ span {
 }
 
 .about-img img {
-    width: 40vw;
+    width: 35vw;
     border-radius: 50%;
-    background-color: skyblue;
+    border: solid 30px skyblue;
 }
 
 .heading {
@@ -204,6 +203,7 @@ span {
 .about-content p {
     font-size: 1.6rem;
     margin: 2rem 0 3rem;
+    text-align: justify;
 }
 
 

@@ -56,7 +56,7 @@ ScrollReveal().reveal(".home-content p, .about-content", { origin: "right" });
 // typed js
 
 const typed = new Typed('.multiple-text', {
-    strings: ['Frontend Developer', 'Graphic Designer', 'Artist'],
+    strings: ['Frontend Developer', 'Web Developer', 'Software Developer'],
     typeSpeed: 100,
     backSpeed: 100,
     backDelay: 1000,
